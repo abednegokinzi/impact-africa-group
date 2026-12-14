@@ -57,3 +57,7 @@ a.partner-card:hover{transform:translateY(-4px);box-shadow:0 15px 34px #10244a12
 .testimonial-grid small{display:block;margin-top:6px;font-size:9px;color:#7b8799}
 @media(max-width:900px){.partner-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:560px){.partner-grid{grid-template-columns:repeat(2,1fr)}.testimonial-grid{grid-template-columns:1fr}.testimonial-grid p{min-height:0}}
+
+.partner-logo-strip{margin:30px 0 24px;padding:14px 18px;background:#fff;border:1px solid #e2e9f1;border-radius:10px;overflow:hidden}
+.partner-logo-strip img{display:block;width:100%;height:auto;max-height:190px;object-fit:contain}
+.partner-queclink{outline:1px solid #d7e4f0}
