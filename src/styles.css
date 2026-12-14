@@ -66,3 +66,8 @@ a.partner-card:hover{transform:translateY(-4px);box-shadow:0 15px 34px #10244a12
 .partner-logo-strip{display:block!important;width:100%;min-height:120px;margin:28px 0 24px;padding:16px 20px;background:#fff;border:1px solid #e2e9f1;border-radius:10px;overflow:hidden}
 .partner-logo-strip img{display:block!important;visibility:visible!important;opacity:1!important;width:100%;height:auto;min-height:100px;max-height:220px;object-fit:contain;object-position:center}
 .partner-note{color:#68788d}
+
+/* Keep the partner ecosystem section visible in production builds */
+#partenaires.partners-section{display:block!important;visibility:visible!important;opacity:1!important;position:relative;z-index:1}
+#partenaires .partner-logo-strip{display:block!important;visibility:visible!important;opacity:1!important;min-height:140px}
+#partenaires .partner-logo-strip img{display:block!important;visibility:visible!important;opacity:1!important;max-width:100%;min-height:110px;object-fit:contain}
