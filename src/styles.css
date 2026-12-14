@@ -61,3 +61,8 @@ a.partner-card:hover{transform:translateY(-4px);box-shadow:0 15px 34px #10244a12
 .partner-logo-strip{margin:30px 0 24px;padding:14px 18px;background:#fff;border:1px solid #e2e9f1;border-radius:10px;overflow:hidden}
 .partner-logo-strip img{display:block;width:100%;height:auto;max-height:190px;object-fit:contain}
 .partner-queclink{outline:1px solid #d7e4f0}
+
+/* Ensure the supplied partner artwork is visible at all breakpoints */
+.partner-logo-strip{display:block!important;width:100%;min-height:120px;margin:28px 0 24px;padding:16px 20px;background:#fff;border:1px solid #e2e9f1;border-radius:10px;overflow:hidden}
+.partner-logo-strip img{display:block!important;visibility:visible!important;opacity:1!important;width:100%;height:auto;min-height:100px;max-height:220px;object-fit:contain;object-position:center}
+.partner-note{color:#68788d}

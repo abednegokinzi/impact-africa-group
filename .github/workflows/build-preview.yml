@@ -1,7 +1,7 @@
-name: Build and preview Impact Africa
+name: Build Impact Africa
 on:
   push:
-    branches: [develop]
+    branches: [main, develop]
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,10 +19,10 @@ jobs:
         run: npm install
       - name: Build production bundle
         run: npm run build
-      - name: Upload preview bundle
+      - name: Upload production build artifact
         uses: actions/upload-artifact@v4
         with:
-          name: impact-africa-develop-preview
+          name: impact-africa-production-build
           path: dist/
           if-no-files-found: error
           retention-days: 7
