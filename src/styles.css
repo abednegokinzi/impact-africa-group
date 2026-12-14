@@ -32,3 +32,28 @@
 .form-progress{height:4px;background:#e7edf4;margin-top:12px;overflow:hidden}.form-progress i{display:block;height:100%;background:#0788bd;transition:width .2s}.form-step{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form-step h3,.form-step fieldset{grid-column:1/-1}.form-step h3{font:700 16px Manrope;margin:4px 0}.form-step fieldset{border:1px solid #dce4ef;padding:12px;display:flex;flex-wrap:wrap;gap:10px}.form-step legend{font-size:11px;font-weight:700;padding:0 5px}.form-step .check-option{display:flex;align-items:center;gap:7px;font-size:11px;color:#4d5d76}.form-step .check-option input{width:auto}.form-navigation{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px}.form-navigation button{cursor:pointer}
 @media(max-width:800px){.fleet-proof{grid-template-columns:1fr;gap:13px}.fleet-types{gap:6px}}
 @media(max-width:560px){.form-step{grid-template-columns:1fr}.form-step h3,.form-step fieldset{grid-column:1}.form-navigation{grid-column:1}}
+
+/* Partner ecosystem and clearly identified illustrative testimonials */
+.partner-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:34px}
+.partner-card{min-height:172px;padding:22px 15px;background:#fff;border:1px solid #e0e7f0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;color:#243653;transition:.2s}
+a.partner-card:hover{transform:translateY(-4px);box-shadow:0 15px 34px #10244a12;border-color:#9ab8d3}
+.partner-mark{font:800 21px Manrope,Arial,sans-serif;letter-spacing:-1px;color:#15539b}
+.teltonika-mark{font-style:italic;font-weight:900;letter-spacing:-1.4px;color:#0755a6}
+.winlon-mark{font-size:27px;font-weight:500;letter-spacing:-1.5px;color:#222}
+.kinprestige-mark{font-size:15px;letter-spacing:2px;color:#0d3447}
+.partner-card>b{font-size:10px;color:#1b3456}
+.partner-card>small{font-size:9px;color:#74839a}
+.partner-queclink{border-color:#c9d9e9;background:linear-gradient(160deg,#fff,#f3f7fb)}
+.partner-queclink .partner-mark{color:#151515;font-style:italic;font-family:Georgia,serif;font-size:24px}
+.partner-queclink>b{color:#087eae}
+.partner-link{display:flex;align-items:center;gap:6px;font-size:9px;font-weight:800;color:#0788bd}
+.partner-note{margin:17px 0 0;font-size:9px;line-height:1.7;color:#77869b}
+.testimonials{padding-top:82px;padding-bottom:90px}
+.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.testimonial-grid article{position:relative;padding:25px;background:#fff;border:1px solid #e1e8f0}
+.testimonial-quote{font:700 48px Georgia,serif;line-height:.7;color:#0788bd}
+.testimonial-grid p{font-size:12px;line-height:1.9;color:#50617a;min-height:100px}
+.testimonial-grid b{display:block;margin-top:15px;font-size:9px;color:#0788bd;text-transform:uppercase;letter-spacing:1px}
+.testimonial-grid small{display:block;margin-top:6px;font-size:9px;color:#7b8799}
+@media(max-width:900px){.partner-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.partner-grid{grid-template-columns:repeat(2,1fr)}.testimonial-grid{grid-template-columns:1fr}.testimonial-grid p{min-height:0}}
