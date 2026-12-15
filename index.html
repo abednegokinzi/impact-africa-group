@@ -1,11 +1,90 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr-CD">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#07143b" />
     <meta name="description" content="Impact Africa Group accompagne les entreprises en RDC avec des solutions GPS, télématiques, gestion de flotte et vidéosurveillance." />
+    <meta name="application-name" content="Impact Africa Group" />
+    <meta name="author" content="Impact Africa Group SARL" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_CD" />
+    <meta property="og:site_name" content="Impact Africa Group SARL" />
+    <meta property="og:title" content="Impact Africa Group | GPS, Télématique & Gestion de flotte" />
+    <meta property="og:description" content="Impact Africa Group accompagne les entreprises en RDC avec des solutions GPS, télématiques, gestion de flotte et vidéosurveillance." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Impact Africa Group | GPS, Télématique & Gestion de flotte" />
+    <meta name="twitter:description" content="Impact Africa Group accompagne les entreprises en RDC avec des solutions GPS, télématiques, gestion de flotte et vidéosurveillance." />
     <title>Impact Africa Group | GPS, Télématique & Gestion de flotte</title>
+    <script>
+      (function () {
+        var host = window.location.hostname;
+        var isPreview = /(^|\\.)(workers\\.dev|pages\\.dev|netlify\\.app)$/.test(host);
+        if (isPreview) {
+          var robots = document.createElement('meta');
+          robots.name = 'robots';
+          robots.content = 'noindex, nofollow';
+          document.head.appendChild(robots);
+        } else {
+          var canonical = document.createElement('link');
+          canonical.rel = 'canonical';
+          canonical.href = window.location.origin + window.location.pathname;
+          document.head.appendChild(canonical);
+          var ogUrl = document.createElement('meta');
+          ogUrl.setAttribute('property', 'og:url');
+          ogUrl.content = canonical.href;
+          document.head.appendChild(ogUrl);
+        }
+        var organization = {
+          '@context': 'https://schema.org',
+          '@graph': [
+            {
+              '@type': 'Organization',
+              '@id': window.location.origin + '/#organization',
+              'name': 'Impact Africa Group SARL',
+              'description': 'Solutions de géolocalisation GPS, télématique, gestion de flotte et vidéosurveillance pour les entreprises.',
+              'email': 'impactgroupafrica@gmail.com',
+              'telephone': '+243802293667',
+              'logo': window.location.origin + '/images/impact-africa-logo.svg',
+              'address': {
+                '@type': 'PostalAddress',
+                'addressLocality': 'Kinshasa',
+                'addressCountry': 'CD'
+              },
+              'areaServed': [
+                { '@type': 'Country', 'name': 'République démocratique du Congo' },
+                { '@type': 'Place', 'name': 'Afrique' }
+              ],
+              'knowsAbout': [
+                'Géolocalisation GPS',
+                'Télématique',
+                'Gestion de flotte automobile',
+                'Vidéosurveillance',
+                'Suivi des véhicules et des actifs'
+              ]
+            },
+            {
+              '@type': 'WebSite',
+              '@id': window.location.origin + '/#website',
+              'name': 'Impact Africa Group',
+              'inLanguage': 'fr-CD',
+              'publisher': { '@id': window.location.origin + '/#organization' }
+            }
+          ]
+        };
+        if (!isPreview) {
+          organization['@graph'][0].url = window.location.origin + '/';
+          organization['@graph'][1].url = window.location.origin + '/';
+        }
+        var schema = document.createElement('script');
+        schema.type = 'application/ld+json';
+        schema.text = JSON.stringify(organization);
+        document.head.appendChild(schema);
+      })();
+    </script>
   </head>
-  <body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
