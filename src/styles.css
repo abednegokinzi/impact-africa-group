@@ -71,3 +71,72 @@ a.partner-card:hover{transform:translateY(-4px);box-shadow:0 15px 34px #10244a12
 #partenaires.partners-section{display:block!important;visibility:visible!important;opacity:1!important;position:relative;z-index:1}
 #partenaires .partner-logo-strip{display:block!important;visibility:visible!important;opacity:1!important;min-height:140px}
 #partenaires .partner-logo-strip img{display:block!important;visibility:visible!important;opacity:1!important;max-width:100%;min-height:110px;object-fit:contain}
+
+
+/* Final review: improve readability in partner and testimonial sections */
+.partners-section .section-heading > p {
+  color: #40516d;
+  font-size: 15px;
+  line-height: 1.85;
+}
+.partner-card {
+  color: #172b4d;
+}
+.partner-card > b {
+  color: #17365f;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.partner-card > small {
+  color: #455a78;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.partner-note {
+  color: #354b69;
+  font-size: 13px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+.partner-note a {
+  color: #067eaf;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 800;
+}
+.testimonials .section-heading > p {
+  color: #40516d;
+  font-size: 15px;
+  line-height: 1.85;
+}
+.testimonial-grid p {
+  color: #344761;
+  font-size: 15px;
+  line-height: 1.85;
+  min-height: 120px;
+}
+.testimonial-grid b {
+  color: #006f9f;
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: .7px;
+}
+.testimonial-grid small {
+  color: #455a78;
+  font-size: 12px;
+  line-height: 1.6;
+}
+@media(max-width:560px) {
+  .partners-section .section-heading > p,
+  .testimonials .section-heading > p {
+    font-size: 14px;
+  }
+  .partner-card > b { font-size: 12px; }
+  .partner-card > small { font-size: 11px; }
+  .testimonial-grid p {
+    font-size: 14px;
+    min-height: 0;
+  }
+  .testimonial-grid b,
+  .testimonial-grid small { font-size: 12px; }
+}
